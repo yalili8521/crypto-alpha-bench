@@ -4,7 +4,7 @@
 **Reviewer**: Codex (gpt-5.4) via codex-bridge MCP, effort=high (10-min timeout)
 **Reviewed**: funding-rate cross-section spec, two rounds (v0→v1, then v1→v2)
 **Method**: spec passed inline; Codex given read access to `tsm_bench.py`, `fetch.py`,
-`LAYER_1_REPORT.md`, `RESEARCH_CRYPTO_ALPHA_AND_BETA.md`. Asked to be blunt.
+`LAYER_1_REPORT.md` and the literature review (kept outside the repository). Asked to be blunt.
 
 ## Round 1 — v0 draft → 3 Fatal + 6 Major
 
@@ -35,7 +35,7 @@
 
 ## Owner input between rounds (2026-06-23)
 
-the author: *"无所谓多空,市场结构决定方向"* — direction-agnostic, will trade long-short
+the author: *"long or short does not matter; market structure decides the direction"* — direction-agnostic, will trade long-short
 perps. This invalidated the v1 "long-biased / retail-can't-short" premise and motivated
 round 2.
 

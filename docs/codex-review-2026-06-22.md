@@ -3,7 +3,7 @@
 **Date**: 2026-06-22
 **Reviewer**: Codex (gpt-5.4) via codex-bridge MCP
 **Reviewed**: Layer 1 TSM bench spec (pre-revision)
-**Method**: Codex given the spec inline + read access to `REPORT.md` and `RESEARCH_CRYPTO_ALPHA_AND_BETA.md`. Asked to push back blunt and specific.
+**Method**: Codex given the spec inline + read access to `REPORT.md` and the literature review (kept outside the repository). Asked to push back blunt and specific.
 
 ## Verdict
 

@@ -65,9 +65,9 @@ python tsmom_ls_bench.py
 The cached parquet files (about 1.8 MB) are included so every bench reproduces without
 network access. Python 3.12.
 
-`RESEARCH_CRYPTO_ALPHA_AND_BETA.md` (Chinese) is the literature review that framed the
-lanes: a multi-agent deep-research pass over 27 sources with 25 claims adversarially
-checked, 12 confirmed and 13 rejected.
+The literature review that framed the lanes (a multi-agent deep-research pass over 27
+sources, 25 claims adversarially checked, 12 confirmed and 13 rejected) is kept outside
+the repository.
 
 ## License
 

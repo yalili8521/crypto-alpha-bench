@@ -51,7 +51,7 @@ Nothing clears Bonferroni at H=1 (best |t| ≈ 2.7). **5-day holding is the swee
 ## What it establishes
 
 - **Cross-sectional ceiling on large-cap basket is ~IR 0.16 gross.** Borri et al. 2025 confirms working alphas concentrate in small-cap tail of a 16k-coin universe.
-- **Reversal > momentum at cross-section**, but TSM > CSM at time-series ([research synthesis](../RESEARCH_CRYPTO_ALPHA_AND_BETA.md)).
+- **Reversal > momentum at cross-section**, but TSM > CSM at time-series (literature review, kept outside the repository).
 - **Move to Layer 1 (TSM)** — higher expected ceiling per the research, same data available.
 
 ## Files (outside vault)

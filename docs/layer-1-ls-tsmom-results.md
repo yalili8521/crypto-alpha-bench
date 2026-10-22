@@ -31,7 +31,7 @@ bar.
   (prior lanes' APT concentration did not recur). Leave-out-best (DOGE): +0.285.
 - Step-0 audit: all 15 sleeves corr ≥ 0.9989 vs OKX spot, zero funding gaps in eval.
 
-## The direct answer to the author's question ("BTC 做空有没有 edge?")
+## The direct answer to the author's question ("is there an edge in shorting BTC?")
 
 **No — not for this class of system.** A daily long-short vol-targeted trend follower
 on BTC alone, over a window containing a full −41% bear it was free to short, earned

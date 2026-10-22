@@ -6,3 +6,6 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Chinese-language literature review, kept locally only
+RESEARCH_CRYPTO_ALPHA_AND_BETA.md

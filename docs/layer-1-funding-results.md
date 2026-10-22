@@ -72,7 +72,7 @@ Not a robust, broad edge.
 
 Long-only version: mean OOS Sharpe **−0.67** across 9 combos (vs dollar-neutral +0.78).
 This shows the short leg is **necessary to this construction** — not that the short leg
-has standalone alpha (Codex caught this overstatement). Consistent with the author's "无所谓多空"
+has standalone alpha (Codex caught this overstatement). Consistent with the author's "long or short does not matter"
 stance being the right call for *this* book, but it doesn't rescue the lane.
 
 ## Data / hygiene notes

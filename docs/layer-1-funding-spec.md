@@ -22,7 +22,7 @@ fail is scoped to "funding cross-section fails on *this universe / this venue*,"
 
 ## Owner constraint (2026-06-23)
 
-the author: *"无所谓多空,市场结构决定方向"* — direction-agnostic, will trade long-short
+the author: *"long or short does not matter; market structure decides the direction"* — direction-agnostic, will trade long-short
 perps. This flips the primary from a long-only spot tilt (v1) to a **perp
 dollar-neutral long-short** book (v2). Spot long-only survives only as a diagnostic.
 
