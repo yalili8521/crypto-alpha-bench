@@ -11,7 +11,9 @@ Period studied: 2024-01 to 2026-06. Universe: 15 large-cap USDT pairs (BTC, ETH,
 BNB, XRP, AVAX, LINK, DOT, ADA, TRX, LTC, ATOM, NEAR, APT, DOGE). Spot data from OKX,
 perpetual OHLCV and hourly funding from Hyperliquid.
 
-## The three tests
+## The four lanes
+
+Lane 0 is an exploratory scan with no gate; lanes 1 to 3 are the three gated tests.
 
 | # | Lane | Script | Predeclared pass bar | Result | Verdict |
 |---|---|---|---|---|---|

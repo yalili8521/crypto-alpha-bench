@@ -1,0 +1,6 @@
+ccxt
+pandas
+pyarrow
+numpy
+scipy
+matplotlib
